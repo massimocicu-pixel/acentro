@@ -1,0 +1,43 @@
+# --- Dipendenze ---
+node_modules/
+
+# --- File temporanei / lock ---
+*.tmp
+.~lock*
+_chk.xlsx
+
+# --- Frame di QA e render intermedi (rigenerabili dagli script) ---
+chk-*.jpg
+d27-*.jpg
+deckv2-*.jpg
+dgfix-*.jpg
+fmk-*.jpg
+lw-*.jpg
+lw2-*.jpg
+mfc-*.jpg
+mfcv2-*.jpg
+op-*.jpg
+prod-*.jpg
+s2v-*.jpg
+sfix-*.jpg
+slide-*.jpg
+
+# --- PDF di render (rigenerabili da .pptx/.xlsx) ---
+*.pdf
+
+# --- Frame/raw temporanei degli asset video ---
+higgsfield_assets/_*
+
+# --- Archivi zip (ridondanti con i file sorgente) ---
+*.zip
+Acentro_Asset_Higgsfield/
+
+# --- OS ---
+.DS_Store
+
+# --- File spuri di sessione ---
+.claude/
+.fuse_hidden*
+zip*
+~$*
+*.lock
